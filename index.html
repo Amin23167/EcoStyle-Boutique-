@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoStyle Boutique - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+    <nav>
+        <div class="logo">EcoStyle Boutique</div>
+
+        <!-- Hamburger Menu -->
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+        <div class="hero-content">
+        <h1>EcoStyle Boutique</h1>
+        <p>Where fashion meets sustainability.</p>
+    </div>
+</header>
+
+    <main>
+        <section class="banner">
+            <img src="banner.jpeg" alt="EcoStyle Boutique Banner" style="width:100%; height:auto;">
+            <div class="banner-text">
+            </div>
+        </section>
+        <section class="video-showcase">
+            <h2>Discover Our Story</h2>
+            <!-- Replace the src with a real video URL, e.g., from YouTube -->
+            <iframe 
+                width="560" 
+                height="315" 
+                src="store_tour.mp4" 
+                title="Store Tour" 
+                style="border:0;" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 EcoStyle Boutique. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", () => {
+        menuToggle.classList.toggle("active");
+        navLinks.classList.toggle("show");
+    });
+</script>
+
+</body>
+</html>
